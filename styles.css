@@ -215,10 +215,21 @@ a{color:inherit;text-decoration:none}
 /* ---------- about ---------- */
 .about{max-width:var(--max);margin:0 auto;padding:0 var(--pad) clamp(64px,9vw,110px)}
 .about-grid{
-  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,64px);
+  display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:clamp(26px,4vw,56px);
   margin-top:clamp(24px,3.4vw,36px);padding-top:clamp(24px,3.4vw,36px);
-  border-top:1px solid var(--line);
+  border-top:1px solid var(--line);align-items:start;
 }
+.portrait{margin:0;grid-row:span 2}
+.portrait img{
+  width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;
+  border-radius:16px;border:1px solid var(--line-strong);background:var(--panel);
+}
+.portrait figcaption{
+  margin-top:11px;font-family:"JetBrains Mono",monospace;font-size:.6rem;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+}
+.about-copy{align-self:start}
+.about-tools{align-self:start}
 .about-copy p{margin:0 0 16px;color:#C2C7CF;font-size:clamp(1rem,1.35vw,1.08rem);line-height:1.68;max-width:56ch}
 .about-copy p:last-child{margin-bottom:0}
 .about-tools dl{margin:16px 0 0;display:flex;flex-direction:column;gap:14px}
@@ -263,7 +274,8 @@ footer p{margin:0;font-size:.68rem;letter-spacing:.14em;color:var(--muted);font-
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:900px){
-  .about-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr;gap:24px}
+  .portrait{grid-row:auto;max-width:240px}
 }
 @media (max-width:680px){
   .grid{grid-template-columns:1fr}
