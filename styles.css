@@ -395,15 +395,16 @@ footer{border-top:1px solid rgba(255,255,255,.06);background:var(--bg)}
 .card-body h3,.reel-meta h2{font-weight:700;letter-spacing:-.02em}
 html[dir="rtl"] .hero h1,html[dir="rtl"] .section-title,html[dir="rtl"] .card-body h3{font-family:"Cairo","Inter",Tahoma,Arial,sans-serif!important}
 
-/* mobile: keep the header inside the viewport (ATHAR cross-link stays in the footer) */
+/* mobile: header keeps the ATHAR cross-link, CV, language and contact on one row at 390px */
 @media (max-width:760px){
-  .topbar{padding-left:14px;padding-right:14px;gap:8px}
-  .actions{gap:6px;min-width:0}
-  .actions .btn{padding:10px 14px;font-size:.64rem;letter-spacing:.1em}
-  #langBtn{padding:10px 12px;font-size:.64rem}
-  .actions a[title="ATHAR AI Creative Studio"]{display:none}
-  .mark{font-size:.8rem}
+  .topbar{padding-left:8px;padding-right:8px;gap:6px}
+  .mark{font-size:.68rem}
+  .actions{gap:4px;margin-left:4px;min-width:0}
+  .actions .btn{padding:8px 9px;font-size:.58rem;letter-spacing:.06em;white-space:nowrap}
+  #langBtn{padding:8px 9px;font-size:.6rem}
+  .actions a[title="ATHAR AI Creative Studio"]{display:inline-flex}
 }
-@media (max-width:420px){
-  .actions .btn{padding:9px 11px;font-size:.6rem}
+@media (max-width:360px){
+  .mark{font-size:.62rem}
+  .actions .btn{padding:7px 7px;font-size:.54rem;letter-spacing:.04em}
 }
