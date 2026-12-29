@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cairo:wght@400;600;700;800&display=swap");
 :root{
   --bg:#07080A;
   --panel:#0D0F13;
@@ -318,3 +319,70 @@ section[id]{scroll-margin-top:96px}
 /* RTL polish: keep section numbers reading left-to-right */
 html[dir="rtl"] .section-title .mono{display:inline-block;direction:ltr;unicode-bidi:isolate;margin-inline-end:10px}
 html[dir="rtl"] .reel-meta .mono{unicode-bidi:isolate}
+
+/* ===== ATHAR unified design system (shared with greenvideoshiko-del.github.io/ATHAR-) ===== */
+:root{
+  --bg:#071426;
+  --panel:#0A1B2E;
+  --panel-2:#0E2136;
+  --line:rgba(255,255,255,.12);
+  --line-strong:rgba(255,255,255,.22);
+  --text:#FFFFFF;
+  --muted:rgba(255,255,255,.66);
+  --gold:#C9971C;
+  --gold-2:#E8C25A;
+  --gold-dim:rgba(201,151,28,.16);
+  --radius:16px;
+  --pad:clamp(18px,4vw,40px);
+  --max:1240px;
+}
+body{background:var(--bg);color:var(--text);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.6}
+html[dir="rtl"] body,body.rtl{font-family:"Cairo","Inter",Tahoma,Arial,sans-serif}
+html[dir="rtl"] *{letter-spacing:0!important}
+h1,h2,h3,h4{font-family:"Inter",system-ui,sans-serif;font-weight:800;line-height:1.08;letter-spacing:-.025em}
+.mono,.kicker,.eyebrow,.card-index,.card-tag,.card-meta,.reel-meta .mono,.section-title .mono,.badges li,.chip{
+  font-family:"Inter",ui-monospace,monospace;font-weight:600;
+}
+.mono{letter-spacing:.14em;text-transform:uppercase}
+/* topbar = ATHAR nav */
+.topbar{
+  background:rgba(5,15,28,.72);
+  -webkit-backdrop-filter:blur(18px) saturate(1.2);
+  backdrop-filter:blur(18px) saturate(1.2);
+  border-bottom:1px solid rgba(169,198,232,.12);
+  padding-top:14px;padding-bottom:14px;
+}
+.topbar.scrolled{background:rgba(5,15,28,.94)}
+.nav a{font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.nav a:hover{color:var(--gold-2)}
+/* buttons = ATHAR */
+.btn{
+  border-radius:100px;padding:15px 26px;font-size:.76rem;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase;font-family:inherit;
+  transition:transform .35s cubic-bezier(.22,.61,.36,1),box-shadow .35s,background .35s,border-color .35s;
+}
+.btn-solid{background:var(--gold);color:#071426;border:1px solid var(--gold);box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.btn-solid:hover{background:#E8C25A;border-color:#E8C25A;color:#071426;transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--line-strong);color:var(--text);background:none}
+.btn-ghost:hover{border-color:var(--gold);background:rgba(201,151,28,.10);transform:translateY(-2px)}
+.btn-lg{padding:15px 26px;font-size:.76rem}
+#langBtn{border-radius:100px;padding:15px 22px;font-size:.72rem;font-weight:700;letter-spacing:.14em}
+/* section headings = ATHAR */
+.eyebrow{font-size:.66rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-2);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--gold);opacity:.8}
+.section-title{font-size:clamp(1.7rem,3.4vw,2.8rem);font-weight:800;letter-spacing:-.025em;line-height:1.08}
+.section-title .mono{color:var(--gold-2);font-size:.8rem;font-weight:600;letter-spacing:.14em}
+/* cards = ATHAR .pcard */
+.card,.reel-frame{
+  border-radius:16px;background:var(--panel);border:1px solid rgba(255,255,255,.06);
+  transition:transform .45s cubic-bezier(.22,.61,.36,1),border-color .45s,box-shadow .45s;
+}
+.card:hover{transform:translateY(-4px);border-color:var(--line-strong);box-shadow:0 24px 48px rgba(0,0,0,.5)}
+.card-tag,.card-index{border-radius:100px;background:rgba(5,15,28,.72);border:1px solid var(--line-strong);color:var(--gold-2);letter-spacing:.14em;font-size:.54rem;font-weight:700;padding:5px 9px;text-transform:uppercase}
+.badges li{border-radius:100px;font-size:.54rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2);background:rgba(201,151,28,.10);border:1px solid rgba(201,151,28,.28);padding:4px 8px}
+.chip{border-radius:100px;font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);color:var(--muted);padding:9px 16px}
+.chip:hover{border-color:var(--line-strong);color:var(--text)}
+.chip.is-active{background:var(--gold);border-color:var(--gold);color:#071426;font-weight:700}
+/* footer = ATHAR */
+footer{border-top:1px solid rgba(255,255,255,.06);background:var(--bg)}
+.footer-link,.soc{border-radius:100px}
