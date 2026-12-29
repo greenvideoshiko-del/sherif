@@ -314,3 +314,7 @@ section[id]{scroll-margin-top:96px}
 @media (max-width:640px){
   .section-title .mono{display:block;font-size:.7rem;letter-spacing:.14em;margin-bottom:6px;white-space:nowrap}
 }
+
+/* RTL polish: keep section numbers reading left-to-right */
+html[dir="rtl"] .section-title .mono{display:inline-block;direction:ltr;unicode-bidi:isolate;margin-inline-end:10px}
+html[dir="rtl"] .reel-meta .mono{unicode-bidi:isolate}
