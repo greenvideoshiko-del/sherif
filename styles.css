@@ -308,3 +308,9 @@ footer p{margin:0;font-size:.68rem;letter-spacing:.14em;color:var(--muted);font-
   *{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
 }
+
+/* --- anchor offset for the fixed header + mobile section number --- */
+section[id]{scroll-margin-top:96px}
+@media (max-width:640px){
+  .section-title .mono{display:block;font-size:.7rem;letter-spacing:.14em;margin-bottom:6px;white-space:nowrap}
+}
