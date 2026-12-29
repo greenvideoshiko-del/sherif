@@ -386,3 +386,11 @@ h1,h2,h3,h4{font-family:"Inter",system-ui,sans-serif;font-weight:800;line-height
 /* footer = ATHAR */
 footer{border-top:1px solid rgba(255,255,255,.06);background:var(--bg)}
 .footer-link,.soc{border-radius:100px}
+
+/* type unification pass 2: force Inter everywhere, keep display rhythm of ATHAR */
+.hero h1,.section-title,.reel-meta h2,.card-body h3,.mark,.f-title,footer h3,.about h2{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Arial,sans-serif!important}
+.hero h1{font-weight:800;letter-spacing:-.035em;line-height:1.02}
+.section-title{font-weight:800;letter-spacing:-.025em;line-height:1.08}
+.section-title .mono{white-space:nowrap;font-weight:600}
+.card-body h3,.reel-meta h2{font-weight:700;letter-spacing:-.02em}
+html[dir="rtl"] .hero h1,html[dir="rtl"] .section-title,html[dir="rtl"] .card-body h3{font-family:"Cairo","Inter",Tahoma,Arial,sans-serif!important}
